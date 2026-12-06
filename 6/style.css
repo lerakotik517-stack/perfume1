@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    background-color: rgb(210, 170, 170);
+}
+
+p::first-letter{
+    color:rgb(137, 31, 31);
+    font-size: 50px;
+    font-weight: 700px;
+} 
+    
+:default::selection {
+    background-color: rgb(100, 25, 25);
+    color: #f0f8ff;
+    border-radius: 1px;
+    
+}
+
+h1 {
+    color: rgb(113, 26, 26);;
+    text-transform: uppercase;
+}
+
+ul, li{
+    text-decoration: underline;
+}
+
+.secondary {
+     text-decoration: dashed line-through;
+}

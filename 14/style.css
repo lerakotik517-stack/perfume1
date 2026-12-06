@@ -1,0 +1,46 @@
+body {
+    background-color: #e5f5f8;
+}
+
+.card {
+    background-color: hsl(0, 60%, 96%);
+    padding: 10px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1)
+}
+
+.card:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+    transform: translateY(-8px);
+    transition: transform 300ms ease-out, box-shadow 300ms ease-out
+}
+
+.accordion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transform: none;
+    padding: 5px 10px;
+    background-color: #eef9fa;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+.accordion-header:hover {
+    transform: none;
+}
+
+.arrow {
+    display: inline-block;
+    transform: rotate(0deg);
+    transition: transform 300ms ease;
+}
+
+.accordion.open .arrow {
+    transform: rotate(180deg);
+}
+
+.accordion-header:hover .arrow {
+    transform: scale(1.1);
+}

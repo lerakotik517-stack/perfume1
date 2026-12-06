@@ -1,0 +1,13 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+header {
+    width: 100%;
+    background-color: beige;
+}
+
+h1 {
+    width: 696px;
+    height: 120px;
+}

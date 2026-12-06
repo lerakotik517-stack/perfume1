@@ -1,0 +1,49 @@
+:root {
+    --primary-color: rgb(142, 142, 228);
+    --secondary-color: rgb(126, 148, 126);
+    --text-color: rgb(70, 15, 15);
+    --main-color: rgb(248, 166, 103);
+    --background-color: rgb(0, 0, 0);
+    --secondary-background-color: ;
+}
+
+h1 {
+    color: var(--primary-color);
+    color:  rgb(132, 132, 214);
+}
+
+h2 {
+    color: var(--secondary-color);
+}
+
+p {
+    color: var(--text-color);
+    background-color: rgb(247, 230, 135);
+    font-size: 20px;
+}
+button {
+    background-color: #9b0505;
+    color: #ffffff;
+    border-radius: 5px;
+    border: 1px solid #000;
+}
+
+div {
+    width: 300px;
+    height: 200px;
+    margin-bottom: 20px;
+    color:  rgb(70, 15, 15);
+    border-radius: 5px;
+}
+
+.hex { background-color: #c79cbe;   } 
+.rgb { background-color: rgb(219, 146, 133); } 
+.rgba { background-color: rgba(170, 241, 200, 0.8); } 
+.hsl { background-color: hsl(200, 63%, 29%); }
+
+.overlay {
+     background-color: rgba(231, 145, 145, 0.5); 
+     padding: 50px; 
+     text-align: center;
+    border-radius: 15px;
+ }

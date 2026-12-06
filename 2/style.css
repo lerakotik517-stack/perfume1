@@ -1,0 +1,81 @@
+nav ul {
+    display: flex;
+    gap: 20px;
+     list-style: none;
+}
+body{
+    background-color:rgb(255, 236, 207)
+}
+h1 {
+    color: rgb(165, 81, 42);
+}
+
+img {
+    border-radius: 15px;
+}
+
+button {
+    background-color: rgb(1, 1, 0);
+    color: white;
+}
+
+h2 {
+    color: #6a4b34;
+}
+
+p {
+    font-size: 17px;
+    color: #6a4b34;
+}
+
+strong {
+    color: #6a4b34;
+}
+section#products {
+    display: block;
+   
+}
+
+
+section#products button {
+    display: block;
+    margin: 10px 0;
+    padding: 8px 15px;
+}
+
+section {
+    padding: 20px;
+}
+
+ul, li{
+    color:#6a4b34;
+}
+form{
+ display: flex;
+ flex-direction: column;
+ width: 50%;
+}
+
+input, select, textarea {
+    padding: 8px;
+    margin: 5px 0;
+}
+
+form button {
+    padding: 10px;
+    margin-top: 10px;
+}
+
+nav a {
+    color: #6a4b34;
+    text-decoration: none;
+}
+
+button:hover {
+    background-color: #7b5b42;
+}
+
+header {
+    background-color: #f3d5b5;
+    padding: 15px;
+}
